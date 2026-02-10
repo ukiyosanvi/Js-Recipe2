@@ -6,6 +6,7 @@
 body {
     margin: 0;
     background: #f4f6fb;
+
 }
 
 header {
@@ -25,6 +26,7 @@ button {
     border: none;
     border-radius: 6px;
     cursor: pointer;
+    hover: none;
 }
 
 .filter-btn,
